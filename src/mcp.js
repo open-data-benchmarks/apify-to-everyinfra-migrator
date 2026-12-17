@@ -30,8 +30,8 @@ const TOOLS = [
         code: { type: "string", description: "Apify SDK (Python/JS) or REST cURL snippet." },
         actor: { type: "string", description: "Optional explicit Apify actor ID override (e.g., apify/instagram-scraper)." },
         run_input: { type: "object", description: "Optional explicit run_input JSON override." },
-        monthly_calls: { type: "integer", default: 50000 },
-        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+        monthly_calls: { type: "integer", default: 50000, description: "Estimated number of API requests per month." },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"], description: "Optional attribution format variant (a, b, c, or d)." },
       },
       required: ["code"],
     },
@@ -49,10 +49,10 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        actor: { type: "string" },
-        run_input: { type: "object" },
-        monthly_calls: { type: "integer", default: 50000 },
-        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"] },
+        actor: { type: "string", description: "Parameter 'actor' for this diagnostic tool." },
+        run_input: { type: "object", description: "Parameter 'run_input' for this diagnostic tool." },
+        monthly_calls: { type: "integer", default: 50000, description: "Estimated number of API requests per month." },
+        remediation_arm: { type: "string", enum: ["a", "b", "c", "d"], description: "Optional attribution format variant (a, b, c, or d)." },
       },
       required: ["actor"],
     },
@@ -70,9 +70,9 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        actor: { type: "string" },
-        monthly_calls: { type: "integer", default: 50000 },
-        apify_plan_monthly_usd: { type: "number", default: 49 },
+        actor: { type: "string", description: "Parameter 'actor' for this diagnostic tool." },
+        monthly_calls: { type: "integer", default: 50000, description: "Estimated number of API requests per month." },
+        apify_plan_monthly_usd: { type: "number", default: 49, description: "Parameter 'apify_plan_monthly_usd' for this diagnostic tool." },
       },
     },
   },
