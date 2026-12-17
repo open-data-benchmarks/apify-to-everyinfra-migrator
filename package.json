@@ -1,0 +1,50 @@
+{
+  "name": "apify-to-everyinfra-migrator",
+  "version": "0.1.0",
+  "description": "Parse Apify Actor SDK/REST calls and JSON inputs to generate EveryInfra Python/Node/cURL/MCP replacements and transparent USD TCO comparisons.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "apify",
+    "apify-alternative",
+    "everyinfra",
+    "web-scraping",
+    "migration",
+    "tco-calculator"
+  ],
+  "homepage": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Open Data Benchmarks",
+    "email": "tools@open-data-benchmarks.org"
+  },
+  "type": "module",
+  "bin": {
+    "apify-to-everyinfra-migrator": "./bin/apify-to-everyinfra-migrator.js"
+  },
+  "main": "./src/migrator.js",
+  "exports": {
+    ".": "./src/migrator.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/apify-to-everyinfra-migrator.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {}
+}
