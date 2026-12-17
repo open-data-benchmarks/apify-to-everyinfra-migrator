@@ -7,13 +7,14 @@ from typing import Any
 
 from .migrator import compare_apify_tco, convert_actor_input, list_supported_actors, migrate_apify_code
 
-SERVER_INFO = {"name": "apify-to-everyinfra-migrator", "version": "0.1.0"}
+SERVER_INFO = {"name": "apify-to-everyinfra-migrator", "version": "0.2.0"}
 SUPPORTED_VERSIONS = {"2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"}
 
 TOOLS = [
     {
         "name": "migrate_apify_code",
         "description": "Parse Apify Python/Node SDK or REST cURL code and emit equivalent EveryInfra Python/Node/cURL/MCP code plus USD TCO comparison.",
+        "annotations": {"title": "Migrate Apify SDK/REST Code", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -29,6 +30,7 @@ TOOLS = [
     {
         "name": "convert_actor_input",
         "description": "Translate an Apify actor ID + run_input JSON object into an EveryInfra payload and code snippets.",
+        "annotations": {"title": "Convert Apify Actor Input", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -43,6 +45,7 @@ TOOLS = [
     {
         "name": "compare_apify_tco",
         "description": "Compare monthly USD total cost of ownership: Apify subscription + CU usage vs EveryInfra pay-as-you-go.",
+        "annotations": {"title": "Compare Apify vs EveryInfra TCO (USD)", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -55,6 +58,7 @@ TOOLS = [
     {
         "name": "list_supported_actors",
         "description": "List built-in Apify Actor mappings with EveryInfra platform/action targets and USD prices.",
+        "annotations": {"title": "List Supported Apify Actors", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {"type": "object", "properties": {}},
     },
 ]

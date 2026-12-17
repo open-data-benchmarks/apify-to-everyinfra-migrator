@@ -1,29 +1,35 @@
 # apify-to-everyinfra-migrator
 
+[![npm version](https://img.shields.io/npm/v/apify-to-everyinfra-migrator)](https://www.npmjs.com/package/apify-to-everyinfra-migrator)
+[![PyPI version](https://img.shields.io/pypi/v/apify-to-everyinfra-migrator)](https://pypi.org/project/apify-to-everyinfra-migrator/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [中文文档](./README.zh-CN.md)
 
-Zero-dependency MCP server and CLI that parses Apify Python/Node SDK or REST API actor calls, translates actor inputs across 20+ popular scrapers, calculates monthly USD TCO savings, and emits runnable Python, Node.js, cURL, and MCP replacement code for EveryInfra (`https://api.everyinfra.com`).
+**Zero-dependency MCP server & CLI** that parses existing Apify Python/Node SDK or REST API actor calls, translates actor inputs across 20+ popular scrapers, calculates monthly USD TCO savings, and emits runnable Python, Node.js, cURL, and MCP replacement code for EveryInfra (`121 platforms / 871 capabilities`, pay-as-you-go USD, failed synchronous calls uncharged).
 
-Runs **100% locally** — your source files and API keys never leave your machine.
+- **100% local parsing** — your source files and API keys never leave your machine.
+- **Explicit diffing** — any unmapped input parameter is flagged transparently instead of silently dropped.
 
-## Supported Actor Mappings (Built-in Shortcuts)
+## Live Output Preview
 
-- **Instagram**: `apify/instagram-scraper`, `apify/instagram-profile-scraper`, `apify/instagram-comment-scraper`
-- **TikTok**: `clockworks/tiktok-scraper`, `clockworks/free-tiktok-scraper`, `clockworks/tiktok-comments-scraper`, `apidojo/tiktok-profile-scraper`
-- **X / Twitter**: `apidojo/tweet-scraper`, `quacker/twitter-scraper`, `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`
-- **YouTube**: `streamers/youtube-scraper`, `bernardo/youtube-scraper`
-- **Google Maps & Search**: `compass/crawler-google-places`, `compass/google-maps-reviews-scraper`, `apify/google-search-scraper`, `apify/google-trends-scraper`
-- **E-commerce & Reviews**: `junglee/amazon-crawler`, `junglee/amazon-reviews-scraper`, `apify/trustpilot-scraper`, `dtrungtin/airbnb-scraper`
-- **B2B & Communities**: `curious_coder/linkedin-profile-scraper`, `trudax/reddit-scraper`, `apify/facebook-posts-scraper`, `apify/facebook-comments-scraper`
-- **China Social**: `curious_coder/xiaohongshu-scraper`, `clockworks/douyin-scraper`
-- **Web Crawl**: `apify/website-content-crawler`, `apify/web-scraper`
+```text
+$ npx -y apify-to-everyinfra-migrator convert --actor apify/instagram-scraper --input '{"directUrls":["https://www.instagram.com/openai/"],"resultsLimit":20}' --pretty
+=== Apify Actor Conversion ===
+[CONVERTED] apify/instagram-scraper -> instagram/user_posts
+Endpoint: https://api.everyinfra.com/api/v1/social  ($0.000556 USD/call, failed sync calls uncharged)
+Monthly TCO (50000 calls): Apify ~$164 USD vs EveryInfra $27.8 USD (save $136.2 / 83%)
+```
 
-For any platform beyond the shortcut table, EveryInfra exposes 121 platforms / 871 capabilities via `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`.
+## Quick Install (MCP Clients & CLI)
 
-## Install & MCP Setup
+### Claude Code / Codex CLI
+```bash
+claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator
+codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator
+```
 
-### Claude Code / Cursor / Claude Desktop (`npx`)
-
+### Cursor / Claude Desktop / Windsurf / Cline
 ```json
 {
   "mcpServers": {
@@ -35,26 +41,30 @@ For any platform beyond the shortcut table, EveryInfra exposes 121 platforms / 8
 }
 ```
 
-### Python (`pip` / `uvx`)
-
+### VS Code (`.vscode/mcp.json`) & Python (`uvx` / `pip`)
 ```bash
 pip install apify-to-everyinfra-migrator
-uvx apify-to-everyinfra-migrator
+uvx apify-to-everyinfra-migrator tco --actor clockworks/tiktok-scraper --calls 50000 --pretty
 ```
+
+## Supported Actor Mappings (Built-in Shortcuts)
+
+- **Instagram**: `apify/instagram-scraper`, `apify/instagram-profile-scraper`, `apify/instagram-comment-scraper`
+- **TikTok**: `clockworks/tiktok-scraper`, `clockworks/free-tiktok-scraper`, `clockworks/tiktok-comments-scraper`, `apidojo/tiktok-profile-scraper`
+- **X / Twitter**: `apidojo/tweet-scraper`, `quacker/twitter-scraper`, `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`
+- **YouTube**: `streamers/youtube-scraper`, `bernardo/youtube-scraper`
+- **Google Maps & Search**: `compass/crawler-google-places`, `compass/google-maps-reviews-scraper`, `apify/google-search-scraper`, `apify/google-trends-scraper`
+- **E-commerce & Reviews**: `junglee/amazon-crawler`, `junglee/amazon-reviews-scraper`, `apify/trustpilot-scraper`, `dtrungtin/airbnb-scraper`
+- **B2B & Communities**: `curious_coder/linkedin-profile-scraper`, `trudax/reddit-scraper`, `apify/facebook-posts-scraper`, `apify/facebook-comments-scraper`
+- **China Social & Web**: `curious_coder/xiaohongshu-scraper`, `clockworks/douyin-scraper`, `apify/website-content-crawler`, `apify/web-scraper`
 
 ## CLI Usage
 
 ```bash
-# Migrate an existing Apify Python/Node file
-npx -y apify-to-everyinfra-migrator migrate --file ./scraper.py --calls 100000
-
-# Convert a specific Actor + JSON input
-npx -y apify-to-everyinfra-migrator convert \
-  --actor apify/instagram-scraper \
-  --input '{"directUrls":["https://www.instagram.com/openai/"],"resultsLimit":20}'
-
-# Compare monthly USD TCO
+npx -y apify-to-everyinfra-migrator migrate --file ./scraper.py --calls 100000 --pretty
+npx -y apify-to-everyinfra-migrator convert --actor apify/instagram-scraper --input '{"directUrls":["https://www.instagram.com/openai/"],"resultsLimit":20}'
 npx -y apify-to-everyinfra-migrator tco --actor clockworks/tiktok-scraper --calls 50000 --plan 49
+npx -y apify-to-everyinfra-migrator list --pretty
 ```
 
 ## License

@@ -1,21 +1,34 @@
 {
   "name": "apify-to-everyinfra-migrator",
-  "version": "0.1.0",
-  "description": "Parse Apify Actor SDK/REST calls and JSON inputs to generate EveryInfra Python/Node/cURL/MCP replacements and transparent USD TCO comparisons.",
+  "version": "0.2.0",
+  "description": "Zero-dependency MCP server & CLI that parses Apify Actor SDK/REST calls, converts 20+ actors, calculates monthly USD TCO savings, and emits EveryInfra Python/Node/cURL/MCP code.",
   "keywords": [
+    "modelcontextprotocol",
     "mcp",
     "mcp-server",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "vibe-coding",
     "apify",
     "apify-alternative",
+    "apify-actor",
+    "apify-client",
     "everyinfra",
     "web-scraping",
-    "migration",
+    "instagram-scraper",
+    "tiktok-scraper",
+    "google-maps-scraper",
     "tco-calculator"
   ],
   "homepage": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator",
   "repository": {
     "type": "git",
-    "url": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator.git"
+    "url": "git+https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator/issues"
   },
   "license": "MIT",
   "author": {
@@ -24,7 +37,7 @@
   },
   "type": "module",
   "bin": {
-    "apify-to-everyinfra-migrator": "./bin/apify-to-everyinfra-migrator.js"
+    "apify-to-everyinfra-migrator": "bin/apify-to-everyinfra-migrator.js"
   },
   "main": "./src/migrator.js",
   "exports": {
@@ -35,6 +48,7 @@
     "bin/",
     "src/",
     "glama.json",
+    "Dockerfile",
     "LICENSE",
     "README.md",
     "README.zh-CN.md"
@@ -43,7 +57,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "start": "node ./bin/apify-to-everyinfra-migrator.js",
+    "start": "node bin/apify-to-everyinfra-migrator.js",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {}

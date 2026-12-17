@@ -7,6 +7,7 @@ import {
   migrateApifyCode,
 } from "../src/migrator.js";
 import { startMcpStdioServer } from "../src/mcp.js";
+import { formatPrettyReport } from "../src/pretty.js";
 
 function parseArgs(argv) {
   const args = [...argv];
@@ -26,15 +27,21 @@ function parseArgs(argv) {
   return { positional, flags };
 }
 
+function outputResult(title, res, flags) {
+  const wantPretty = Boolean(flags.pretty) || (Boolean(process.stdout.isTTY) && !flags.json);
+  if (wantPretty) console.log(formatPrettyReport(title, res, { useColor: !process.env.NO_COLOR }));
+  else console.log(JSON.stringify(res, null, 2));
+}
+
 function printHelp() {
-  console.log(`apify-to-everyinfra-migrator (v0.1.0)
+  console.log(`apify-to-everyinfra-migrator (v0.2.0)
 
 Usage:
   apify-to-everyinfra-migrator                     Start MCP server over stdio
-  apify-to-everyinfra-migrator migrate --file <path> | --code <snippet> [--calls 50000] [--arm a|b|c|d]
-  apify-to-everyinfra-migrator convert --actor <id> [--input JSON] [--calls 50000] [--arm a|b|c|d]
-  apify-to-everyinfra-migrator tco --actor <id> [--calls 50000] [--plan 49]
-  apify-to-everyinfra-migrator list
+  apify-to-everyinfra-migrator migrate --file <path> | --code <snippet> [--calls 50000] [--arm a|b|c|d] [--pretty|--json]
+  apify-to-everyinfra-migrator convert --actor <id> [--input JSON] [--calls 50000] [--arm a|b|c|d] [--pretty|--json]
+  apify-to-everyinfra-migrator tco --actor <id> [--calls 50000] [--plan 49] [--pretty|--json]
+  apify-to-everyinfra-migrator list [--pretty|--json]
 `);
 }
 
@@ -50,7 +57,7 @@ function main() {
     return;
   }
   if (cmd === "list") {
-    console.log(JSON.stringify({ actors: listSupportedActors() }, null, 2));
+    outputResult("Supported Apify Actors", { actors: listSupportedActors() }, flags);
     return;
   }
   if (cmd === "migrate") {
@@ -62,7 +69,7 @@ function main() {
       arm: flags.arm,
       customRef: flags.ref,
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("Apify Migration Plan", res, flags);
     return;
   }
   if (cmd === "convert") {
@@ -80,7 +87,7 @@ function main() {
       arm: flags.arm,
       customRef: flags.ref,
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("Apify Actor Conversion", res, flags);
     return;
   }
   if (cmd === "tco") {
@@ -89,7 +96,7 @@ function main() {
       monthlyCalls: Number(flags.calls || 50000),
       apifyPlanMonthlyUsd: Number(flags.plan || 49),
     });
-    console.log(JSON.stringify(res, null, 2));
+    outputResult("Apify vs EveryInfra TCO (USD)", res, flags);
     return;
   }
   printHelp();
