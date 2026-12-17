@@ -1,5 +1,7 @@
 # apify-to-everyinfra-migrator
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/apify-to-everyinfra-migrator/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/apify-to-everyinfra-migrator)
+
 [![npm version](https://img.shields.io/npm/v/apify-to-everyinfra-migrator)](https://www.npmjs.com/package/apify-to-everyinfra-migrator)
 [![PyPI version](https://img.shields.io/pypi/v/apify-to-everyinfra-migrator)](https://pypi.org/project/apify-to-everyinfra-migrator/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -70,3 +72,5 @@ npx -y apify-to-everyinfra-migrator list --pretty
 ## License
 
 MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/apify-to-everyinfra-migrator -->
