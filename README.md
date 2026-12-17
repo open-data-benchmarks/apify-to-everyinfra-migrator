@@ -69,6 +69,19 @@ npx -y apify-to-everyinfra-migrator tco --actor clockworks/tiktok-scraper --call
 npx -y apify-to-everyinfra-migrator list --pretty
 ```
 
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Convert this Apify Instagram Scraper Python code to direct REST API and compare monthly Apify pricing vs pay-as-you-go USD."
+- "Estimate our monthly Apify alternative savings for 200K TikTok/Instagram/Google Maps runs with 15% retry overhead."
+- "List all supported Apify Actors and emit a copy-paste Node.js migration snippet."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y apify-to-everyinfra-migrator tco --actor apify/instagram-scraper --calls 100000 --pretty
+```
+
 ## License
 
 MIT

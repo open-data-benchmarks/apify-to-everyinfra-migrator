@@ -20,7 +20,9 @@
     "instagram-scraper",
     "tiktok-scraper",
     "google-maps-scraper",
-    "tco-calculator"
+    "tco-calculator",
+    "model-context-protocol",
+    "apify-pricing"
   ],
   "homepage": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator",
   "repository": {
