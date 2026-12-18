@@ -14,6 +14,8 @@
 - **100% local parsing** — your source files and API keys never leave your machine.
 - **Explicit diffing** — any unmapped input parameter is flagged transparently instead of silently dropped.
 
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 121 platforms / 871 capabilities.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/hero-demo.gif" alt="apify-to-everyinfra-migrator live CLI & MCP terminal demo" width="820" />
 </p>
