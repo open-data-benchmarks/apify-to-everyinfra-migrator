@@ -8,6 +8,10 @@
 
 **零依赖开源 MCP Server 与 CLI 迁移器**：自动解析现有 Apify Python/Node SDK 或 REST cURL 调用代码与 Actor JSON 参数，一键生成等价的 EveryInfra（`121 平台 / 871 能力`，零月租、同步失败不扣费）Python / Node.js / cURL / MCP 可运行替代代码，并按月度调用量输出透明 USD TCO 账单测算。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/hero-demo.gif" alt="apify-to-everyinfra-migrator 终端与 MCP 实时演示" width="820" />
+</p>
+
 ## 运行效果预览
 
 ```text
@@ -30,3 +34,9 @@ uvx apify-to-everyinfra-migrator tco --actor clockworks/tiktok-scraper --calls 5
 ## 开源协议
 
 MIT
+
+## 架构与数据流（零密钥本地执行）
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/architecture.svg" alt="apify-to-everyinfra-migrator 本地离线架构图" width="880" />
+</p>

@@ -13,6 +13,10 @@
 - **100% local parsing** — your source files and API keys never leave your machine.
 - **Explicit diffing** — any unmapped input parameter is flagged transparently instead of silently dropped.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/hero-demo.gif" alt="apify-to-everyinfra-migrator live CLI & MCP terminal demo" width="820" />
+</p>
+
 ## Live Output Preview
 
 ```text
@@ -81,6 +85,12 @@ npx -y apify-to-everyinfra-migrator list --pretty
 ```bash
 npx -y apify-to-everyinfra-migrator tco --actor apify/instagram-scraper --calls 100000 --pretty
 ```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/architecture.svg" alt="apify-to-everyinfra-migrator offline deterministic architecture" width="880" />
+</p>
 
 ## License
 
