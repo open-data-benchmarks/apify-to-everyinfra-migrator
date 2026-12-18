@@ -92,6 +92,11 @@ npx -y apify-to-everyinfra-migrator tco --actor apify/instagram-scraper --calls 
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/architecture.svg" alt="apify-to-everyinfra-migrator offline deterministic architecture" width="880" />
 </p>
 
+## Related Migration & Benchmark Guides
+
+- [Apify Zillow Scraper Alternative & Migration Guide](https://everyinfra.com/en/blog/apify-zillow-scraper-alternative?ref=d2-apifymig-d-b1) — Real-world Actor-to-REST migration walkthrough and USD cost breakdown.
+- [Oxylabs & Enterprise Scraping API Alternatives (2026)](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-apifymig-d-b1) — Pay-as-you-go benchmark vs monthly seat/commitment scraping platforms.
+
 ## License
 
 MIT

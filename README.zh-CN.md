@@ -40,3 +40,8 @@ MIT
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/architecture.svg" alt="apify-to-everyinfra-migrator 本地离线架构图" width="880" />
 </p>
+
+## 相关迁移与基准指南
+
+- [Apify Zillow 爬虫替代与迁移实战指南](https://everyinfra.com/en/blog/apify-zillow-scraper-alternative?ref=d2-apifymig-d-b1) — Actor 转同步 REST 的完整迁移步骤与 USD 成本对比。
+- [Oxylabs 与企业级抓取 API 替代方案对比](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-apifymig-d-b1) — 按量计费与月度保底方案的实测基准。
