@@ -1,0 +1,167 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI that parses Apify Actor SDK/REST calls, converts 20+ actors, calculates monthly USD TCO savings, and emits EveryInfra Python/Node/cURL/MCP code.",
+  "homepage": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator",
+  "identifier": "open-data-benchmarks-apify-to-everyinfra-migrator",
+  "name": "apify-to-everyinfra-migrator",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "modelcontextprotocol",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "vibe-coding",
+    "apify",
+    "apify-alternative",
+    "apify-actor",
+    "apify-client",
+    "everyinfra",
+    "web-scraping",
+    "instagram-scraper",
+    "tiktok-scraper",
+    "google-maps-scraper",
+    "tco-calculator",
+    "model-context-protocol",
+    "apify-pricing"
+  ],
+  "tools": [
+    {
+      "name": "migrate_apify_code",
+      "description": "Parse Apify Python/Node SDK or REST cURL code and emit equivalent EveryInfra Python/Node/cURL/MCP code plus USD TCO comparison.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Apify SDK (Python/JS) or REST cURL snippet."
+          },
+          "actor": {
+            "type": "string",
+            "description": "Optional explicit Apify actor ID override (e.g., apify/instagram-scraper)."
+          },
+          "run_input": {
+            "type": "object",
+            "description": "Optional explicit run_input JSON override."
+          },
+          "monthly_calls": {
+            "type": "integer",
+            "default": 50000,
+            "description": "Estimated number of API requests per month."
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "code"
+        ]
+      },
+      "annotations": {
+        "title": "Migrate Apify SDK/REST Code",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "convert_actor_input",
+      "description": "Translate an Apify actor ID + run_input JSON object into an EveryInfra payload and code snippets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "actor": {
+            "type": "string",
+            "description": "Parameter 'actor' for this diagnostic tool."
+          },
+          "run_input": {
+            "type": "object",
+            "description": "Parameter 'run_input' for this diagnostic tool."
+          },
+          "monthly_calls": {
+            "type": "integer",
+            "default": 50000,
+            "description": "Estimated number of API requests per month."
+          },
+          "remediation_arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "actor"
+        ]
+      },
+      "annotations": {
+        "title": "Convert Apify Actor Input",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "compare_apify_tco",
+      "description": "Compare monthly USD total cost of ownership: Apify subscription + CU usage vs EveryInfra pay-as-you-go.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "actor": {
+            "type": "string",
+            "description": "Parameter 'actor' for this diagnostic tool."
+          },
+          "monthly_calls": {
+            "type": "integer",
+            "default": 50000,
+            "description": "Estimated number of API requests per month."
+          },
+          "apify_plan_monthly_usd": {
+            "type": "number",
+            "default": 49,
+            "description": "Parameter 'apify_plan_monthly_usd' for this diagnostic tool."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Compare Apify vs EveryInfra TCO (USD)",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_supported_actors",
+      "description": "List built-in Apify Actor mappings with EveryInfra platform/action targets and USD prices.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      },
+      "annotations": {
+        "title": "List Supported Apify Actors",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.2.0"
+}
