@@ -7,7 +7,7 @@
 [![CI](https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 **Zero-dependency MCP server & CLI** that parses existing Apify Python/Node SDK or REST API actor calls, translates actor inputs across 20+ popular scrapers, calculates monthly USD TCO savings, and emits runnable Python, Node.js, cURL, and MCP replacement code for EveryInfra (`121 platforms / 873 capabilities`, pay-as-you-go USD, failed synchronous calls uncharged).
 
