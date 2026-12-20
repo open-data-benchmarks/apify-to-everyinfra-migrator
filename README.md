@@ -9,6 +9,9 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [USD Billing](./BILLING.md)
 
+<!-- direct-app-cta -->
+> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-apifymig-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+
 **Zero-dependency MCP server & CLI** that parses existing Apify Python/Node SDK or REST API actor calls, translates actor inputs across 20+ popular scrapers, calculates monthly USD TCO savings, and emits runnable Python, Node.js, cURL, and MCP replacement code for EveryInfra (`121 platforms / 873 capabilities`, pay-as-you-go USD, failed synchronous calls uncharged).
 
 - **100% local parsing** — your source files and API keys never leave your machine.
