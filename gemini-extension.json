@@ -1,0 +1,16 @@
+{
+  "name": "apify-to-everyinfra-migrator",
+  "version": "0.2.1",
+  "description": "Zero-dependency MCP server & CLI that parses Apify Actor SDK/REST calls, converts 20+ actors, calculates monthly USD TCO savings, and emits EveryInfra Python/Node/cURL/MCP code.",
+  "mcpServers": {
+    "apify-to-everyinfra-migrator": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/apify-to-everyinfra-migrator.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
