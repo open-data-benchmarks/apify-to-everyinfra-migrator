@@ -559,7 +559,7 @@ export function convertActorInput({
         arm: cohort,
         ref,
         catalog_url: "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
-        signup_url: `https://everyinfra.com/en/pricing?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}`,
+        signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}`,
       },
     };
   }
@@ -603,7 +603,7 @@ export function convertActorInput({
           ? "Compare Apify subscription + CU cost vs EveryInfra pay-per-success ($2 trial credit available on request)"
           : "Test converted call via 30-call Coding Agent sandbox or console key",
       sandbox_endpoint: chosenArm === "c" ? undefined : "https://api.everyinfra.com/v1/sandbox/token",
-      signup_url: `https://everyinfra.com/en/pricing?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}`,
+      signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}`,
     },
   };
 }

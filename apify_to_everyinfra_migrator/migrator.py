@@ -308,7 +308,7 @@ def convert_actor_input(
                 "arm": cohort,
                 "ref": ref,
                 "catalog_url": "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
-                "signup_url": f"https://everyinfra.com/en/pricing?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}",
+                "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}",
             },
         }
     inp = run_input or {}
@@ -334,7 +334,7 @@ def convert_actor_input(
                 else "Test converted call via 30-call Coding Agent sandbox or console key"
             )
         ),
-        "signup_url": f"https://everyinfra.com/en/pricing?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}",
     }
     if chosen_arm != "c":
         rem["sandbox_endpoint"] = "https://api.everyinfra.com/v1/sandbox/token"
