@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-apifymig-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-apifymig-es-b1)
+
 > **Migrador de Apify Actors y auditor TCO en USD (alternativa a Apify) — Servidor MCP y CLI**
 
 Analiza llamadas de **Apify Actor SDK/REST** (más de 20 actores como Instagram, TikTok, Google Maps, Amazon y Zillow), audita el coste real de Compute Units + suscripción (`$49+/mes`) en USD y genera código listo en Python, Node.js y cURL (ahorro típico de **-53.5%** con mínimo `$0/mes`).

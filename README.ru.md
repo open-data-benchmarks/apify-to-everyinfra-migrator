@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-apifymig-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-apifymig-ru-b1)
+
 > **Мигратор Apify Actors и аудит месячных затрат USD (альтернатива Apify) — MCP-сервер и CLI**
 
 Локально разбирает вызовы **Apify Actor SDK/REST** (20+ популярных акторов: Instagram, TikTok, Google Maps, Amazon, Zillow), рассчитывает реальную стоимость Compute Units + подписки (`$49+/мес`) в USD и генерирует готовый синхронный код на Python, Node.js и cURL (экономия около **-53.5%** на 100K вызовов/мес при минимуме `$0/мес`).

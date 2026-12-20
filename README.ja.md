@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-apifymig-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-apifymig-ja-b1)
+
 > **Apify Actor 代替・移行コード生成＆月額 USD TCO 監査 MCP サーバー & CLI**
 
 **Apify Actor**（Instagram・TikTok・Google Maps・Amazon・Zillow 等 20 種以上）の SDK/REST 呼び出しを解析し、月額基本料 `$0`・従量 USD の同期 Python / Node.js / cURL コードへオフライン変換。Compute Units の隠れコストを定量比較します（月 10 万件で約 **-53.5%** 削減）。
