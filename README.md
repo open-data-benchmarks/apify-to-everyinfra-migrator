@@ -123,6 +123,10 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 - [Apify Zillow Scraper Alternative & Migration Guide](https://everyinfra.com/en/blog/apify-zillow-scraper-alternative?ref=d2-apifymig-d-b1) — Real-world Actor-to-REST migration walkthrough and USD cost breakdown.
 - [Oxylabs & Enterprise Scraping API Alternatives (2026)](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-apifymig-d-b1) — Pay-as-you-go benchmark vs monthly seat/commitment scraping platforms.
+- [Pinduoduo API Alternatives: TMAPI vs Apify vs Bright Data](https://everyinfra.com/en/blog/pinduoduo-api-alternatives-tmapi-apify-brightdata?ref=d2-apifymig-d-b1) — E-commerce API cost and reliability comparison.
+- [ScrapingBee Alternatives (2026)](https://everyinfra.com/en/blog/scrapingbee-alternatives?ref=d2-apifymig-d-b1) — Structured APIs vs raw HTML proxy credits.
+- [Outscraper Alternatives](https://everyinfra.com/en/blog/outscraper-alternatives?ref=d2-apifymig-d-b1) — Replacing per-record enrichment scrapers with unified endpoints.
+- [Interactive Scraping API TCO Calculator (Hugging Face Space)](https://huggingface.co/spaces/odb-curator/scraping-api-tco-latency-bench) — Model monthly USD savings interactively in your browser.
 
 ## License
 
