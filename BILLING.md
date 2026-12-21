@@ -1,6 +1,6 @@
 # Apify Actors vs Pay-As-You-Go USD Billing Comparison (`BILLING.md`)
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, $0 compute unit fees, failed requests $0).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, $0 compute unit fees, per-key caps & transparent pay-as-you-go).**
 
 ## Key Billing Differences
 | Dimension | Typical Apify Actor Stack | EveryInfra Pay-As-You-Go |
