@@ -554,7 +554,7 @@ export function convertActorInput({
       supported: false,
       actor: normalizeActorId(actor),
       message:
-        "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 121 platforms / 873 capabilities.",
+        "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 138 platforms / 1,134 capabilities.",
       recommended_remediation: {
         arm: cohort,
         ref,
