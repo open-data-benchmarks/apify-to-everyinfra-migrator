@@ -13,4 +13,4 @@
 - Live Machine-Readable Catalog: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Full Apify Migration Guide: https://everyinfra.com/en/blog/apify-alternatives?ref=d2-apifymig-bill-b1
 
-- **Get API Key (`/app`)**: [https://everyinfra.com/app?ref=d2-apifymig-bill-b1](https://everyinfra.com/app?ref=d2-apifymig-bill-b1) · **API Docs**: [https://everyinfra.com/app?ref=d2-apifymig-bill-b1](https://everyinfra.com/app?ref=d2-apifymig-bill-b1)
+- **Get API Key (`/app`)**: [https://everyinfra.com/app?ref=d2-apifymig-bill-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-apifymig-bill-b1&ui_locales=en) · **API Docs**: [https://everyinfra.com/app?ref=d2-apifymig-bill-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-apifymig-bill-b1&ui_locales=en)
