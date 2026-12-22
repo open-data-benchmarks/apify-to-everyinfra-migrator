@@ -9,7 +9,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-apifymig-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`） · [API 文档](https://everyinfra.com/en/docs?ref=d2-apifymig-zh-b1)
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-apifymig-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 **零依赖开源 MCP Server 与 CLI 迁移器**：自动解析现有 Apify Python/Node SDK 或 REST cURL 调用代码与 Actor JSON 参数，一键生成等价的 EveryInfra（`138 平台 / 1,142 能力`，零月租、同步失败不扣费）Python / Node.js / cURL / MCP 可运行替代代码，并按月度调用量输出透明 USD TCO 账单测算。
 
