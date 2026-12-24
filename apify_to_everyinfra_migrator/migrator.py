@@ -303,7 +303,7 @@ def convert_actor_input(
         return {
             "supported": False,
             "actor": normalize_actor_id(actor),
-            "message": "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 160 platforms / 1,713 capabilities.",
+            "message": "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 171 platforms / 1,753 capabilities.",
             "recommended_remediation": {
                 "arm": cohort,
                 "ref": ref,
