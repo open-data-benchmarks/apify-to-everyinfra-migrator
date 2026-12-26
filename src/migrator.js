@@ -554,12 +554,12 @@ export function convertActorInput({
       supported: false,
       actor: normalizeActorId(actor),
       message:
-        "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 176 platforms / 1,818 data capabilities.",
+        "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 176 platforms / 1,820 data capabilities.",
       recommended_remediation: {
         arm: cohort,
         ref,
         catalog_url: "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
-        signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`,
+        signup_url: `https://everyinfra.com/en/docs?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`,
       },
     };
   }
@@ -603,7 +603,7 @@ export function convertActorInput({
           ? "Compare Apify subscription + CU cost vs EveryInfra pay-per-success ($2 trial credit available on request)"
           : "Test converted call via 30-call Coding Agent sandbox or console key",
       sandbox_endpoint: chosenArm === "c" ? undefined : "https://api.everyinfra.com/v1/sandbox/token",
-      signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`,
+      signup_url: `https://everyinfra.com/en/docs?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`,
     },
   };
 }

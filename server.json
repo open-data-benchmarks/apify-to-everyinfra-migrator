@@ -6,12 +6,12 @@
     "url": "https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator",
     "source": "github"
   },
-  "version": "0.2.1",
+  "version": "0.2.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "apify-to-everyinfra-migrator",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "transport": {
         "type": "stdio"
       }

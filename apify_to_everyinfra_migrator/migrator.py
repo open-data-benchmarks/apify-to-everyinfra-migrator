@@ -303,12 +303,12 @@ def convert_actor_input(
         return {
             "supported": False,
             "actor": normalize_actor_id(actor),
-            "message": "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 176 platforms / 1,818 data capabilities.",
+            "message": "Actor not in static shortcut map. Query `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1` to inspect all 176 platforms / 1,820 data capabilities.",
             "recommended_remediation": {
                 "arm": cohort,
                 "ref": ref,
                 "catalog_url": "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
-                "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}&ui_locales=en",
+                "signup_url": f"https://everyinfra.com/en/docs?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}&ui_locales=en",
             },
         }
     inp = run_input or {}
@@ -334,7 +334,7 @@ def convert_actor_input(
                 else "Test converted call via 30-call Coding Agent sandbox or console key"
             )
         ),
-        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}&ui_locales=en",
+        "signup_url": f"https://everyinfra.com/en/docs?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}&ui_locales=en",
     }
     if chosen_arm != "c":
         rem["sandbox_endpoint"] = "https://api.everyinfra.com/v1/sandbox/token"
