@@ -11,9 +11,9 @@
 <!-- direct-app-cta -->
 > **1-Click 获取 API Key（`$0` 月租 · 同步调用失败不收费 · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-apifymig-zh-b1&ui_locales=en) · 或免注册即买即用 Key（`$10` 起，[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-zh-b1)，余额永不过期）
 
-**零依赖开源 MCP Server 与 CLI 迁移器**：自动解析现有 Apify Python/Node SDK 或 REST cURL 调用代码与 Actor JSON 参数，一键生成等价的 EveryInfra（`176 平台 / 1,785 能力`，零月租、同步失败不扣费）Python / Node.js / cURL / MCP 可运行替代代码，并按月度调用量输出透明 USD TCO 账单测算。
+**零依赖开源 MCP Server 与 CLI 迁移器**：自动解析现有 Apify Python/Node SDK 或 REST cURL 调用代码与 Actor JSON 参数，一键生成等价的 EveryInfra（`176 平台 / 1,818 能力`，零月租、同步失败不扣费）Python / Node.js / cURL / MCP 可运行替代代码，并按月度调用量输出透明 USD TCO 账单测算。
 
-> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，同步调用失败不收费）** — 统一 REST 与 Hosted MCP，覆盖 176 平台 / 1,785 能力。
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，同步调用失败不收费）** — 统一 REST 与 Hosted MCP，覆盖 176 平台 / 1,818 能力。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/apify-to-everyinfra-migrator/main/assets/hero-demo.gif" alt="apify-to-everyinfra-migrator 终端与 MCP 实时演示" width="820" />
