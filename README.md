@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/apify-to-everyinfra-migrator)](https://www.npmjs.com/package/apify-to-everyinfra-migrator) [![PyPI](https://img.shields.io/pypi/v/apify-to-everyinfra-migrator)](https://pypi.org/project/apify-to-everyinfra-migrator/) [![CI](https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Broken Apify Actor / unpredictable Compute Unit burn / $49+ mo floor` → **Auto-convert Actor code locally & switch to flat USD per-call JSON (`183` platforms / `1,873` capabilities + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `Broken Apify Actor / unpredictable Compute Unit burn / $49+ mo floor` → **Auto-convert Actor code locally & switch to flat USD per-call JSON (`184` platforms / `1,903` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 npx -y apify-to-everyinfra-migrator migrate --actor clockworks/tiktok-scraper
@@ -130,7 +130,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**183 platforms / 1,873 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-apifymig-docs-1227)):
+Verified against EveryInfra's live catalog (**184 platforms / 1,903 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-apifymig-docs-1227)):
 
 - [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-apifymig-g1-b2)
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-apifymig-g1-b2)
