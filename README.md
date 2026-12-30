@@ -137,3 +137,16 @@ Verified against EveryInfra's live catalog (**183 platforms / 1,872 data capabil
 <!-- d2-g1-benchmarks-2026-12-23:end -->
 
 <!-- mcp-name: io.github.open-data-benchmarks/apify-to-everyinfra-migrator -->
+
+## Migrating HTTP `404` / Retired Apify LinkedIn Actors (`16` Live Endpoints)
+
+If a LinkedIn Actor returns `HTTP 404` or is removed, map directly to `POST https://api.everyinfra.com/api/v1/social` (`platform: "linkedin"`, `$0/mo`, Failed synchronous calls are not charged):
+
+| LinkedIn Task | `action` | Verified Rate (USD / 1K) |
+|---|---|---|
+| Person profile / profile search | `person_profile` (`$0.78`) / `profile_search` (`$0.56`) | `$0.56`–`$0.78` |
+| Company profile / employees | `company_profile` (`$0.56`) / `employees` (`$0.79`) | `$0.56`–`$0.79` |
+| Jobs / job detail | `jobs` (`$0.56`) / `job_detail` (`$1.19`) | `$0.56`–`$1.19` |
+| Company posts / person posts / ads | `company_posts` (`$2.32`) / `person_posts` (`$4.00`) / `ads` (`$0.94`) | `$0.94`–`$4.00` |
+
+Docs: [everyinfra.com/en/linkedin-api](https://everyinfra.com/en/linkedin-api?ref=d2-apify-li404-b1) · No-signup key from `$10`: [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-apify-li404-b1)
