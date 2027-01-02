@@ -602,7 +602,7 @@ export function convertActorInput({
           : chosenArm === "c"
           ? "Compare Apify subscription + CU cost vs EveryInfra pay-per-success ($2 trial credit available on request)"
           : "Test converted call via 30-call Coding Agent sandbox or console key",
-      sandbox_endpoint: chosenArm === "c" ? undefined : "https://api.everyinfra.com/v1/sandbox/token",
+      sandbox_endpoint: chosenArm === "c" ? undefined : "https://api.everyinfra.com/api/v1/sandbox/token",
       signup_url: `https://everyinfra.com/en/docs?ref=${ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign=${cohort}&ui_locales=en`,
     },
   };

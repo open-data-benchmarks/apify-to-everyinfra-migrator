@@ -337,7 +337,7 @@ def convert_actor_input(
         "signup_url": f"https://everyinfra.com/en/docs?ref={ref}&utm_source=d2-apifymig&utm_medium=mcp&utm_campaign={cohort}&ui_locales=en",
     }
     if chosen_arm != "c":
-        rem["sandbox_endpoint"] = "https://api.everyinfra.com/v1/sandbox/token"
+        rem["sandbox_endpoint"] = "https://api.everyinfra.com/api/v1/sandbox/token"
 
     return {
         "supported": True,
